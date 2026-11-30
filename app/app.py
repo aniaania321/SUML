@@ -6,7 +6,7 @@ st.set_page_config(
     layout="centered"
 )
 
-st.title("Iris Species Predictor")
+st.title("Iris Species Predictor 2")
 
 st.write("Enter the measurements of an iris flower to predict which of the three Iris species it belongs to.")
 
